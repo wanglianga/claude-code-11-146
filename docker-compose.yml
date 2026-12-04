@@ -1,0 +1,8 @@
+services:
+  stitch-console:
+    build: .
+    image: integer-translation-stitch-console:1.0.0
+    container_name: integer-stitch-console
+    ports:
+      - "8080:80"
+    restart: unless-stopped

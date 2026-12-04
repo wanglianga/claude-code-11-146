@@ -1,0 +1,34 @@
+{
+  "name": "integer-translation-stitch-console",
+  "version": "1.0.0",
+  "private": true,
+  "description": "浏览器整数平移拼接台：React + TypeScript 配准、Canvas 像素预览、IndexedDB 工程落盘",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "verify": "vitest run --reporter=verbose",
+    "smoke": "tsx scripts/browser-smoke.ts",
+    "smoke:chromium-deps": "bash scripts/setup-chromium-deps.sh"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/pngjs": "6.0.5",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.3",
+    "playwright-core": "^1.49.1",
+    "pngjs": "7.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "5.6.3",
+    "vite": "5.4.11",
+    "vitest": "2.1.5"
+  }
+}
